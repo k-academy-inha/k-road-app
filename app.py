@@ -219,7 +219,11 @@ def render_top_banner():
     b64 = _logo_b64()
     logo_html = ""
     if b64:
-        logo_html = (f'<img src="data:image/png;base64,{b64}" alt="" style="height:50px;flex-shrink:0;">'
+        # 로고만 K-ROAD 누리집 링크(새 탭). alt 가 화면낭독기 사용자에게는 링크 이름이 된다.
+        logo_html = (f'<a href="https://k-road.kr/" target="_blank" rel="noopener noreferrer" '
+                     f'style="display:block;flex-shrink:0;">'
+                     f'<img src="data:image/png;base64,{b64}" '
+                     f'alt="인하대학교 국제관계연구소 K학술확산연구센터 — K-ROAD 누리집으로" style="height:50px;"></a>'
                      f'<div style="width:1px;height:38px;background:{INPUT_BORDER};margin:0 22px;flex-shrink:0;"></div>')
     name_html = (f'<div style="font-size:21px;font-weight:700;color:{INK};letter-spacing:-0.5px;'
                  f'white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;">{SYSTEM_NAME}</div>')
