@@ -1,0 +1,11 @@
+# 기본값: 줄 끝을 건드리지 않는다(이미지 등 바이너리는 그대로)
+* -text
+
+# 텍스트 파일은 저장소 안에서 LF 로 정규화한다
+*.py   text eol=lf
+*.md   text eol=lf
+*.yaml text eol=lf
+*.yml  text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.txt  text eol=lf
